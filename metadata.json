@@ -1,0 +1,6 @@
+{
+  "name": "Animated Counter Showcase",
+  "description": "An advanced laboratory to customize, test, and compare high-fidelity animated counters and micro-interactions in real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
